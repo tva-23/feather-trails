@@ -1,0 +1,24 @@
+Feather Trails • Willow Valley
+
+Kenney • Nature Kit and Graveyard Kit (lightpost and atlas), CC0
+https://kenney.nl/assets/nature-kit
+https://kenney.nl/assets/graveyard-kit
+
+mess110 • Bird, public domain / CC0. Converted to FBX with rig parenting updated and new plumage regions.
+https://opengameart.org/content/bird-1
+Čestmír Dammer • Butterfly Animated, CC0. Converted to FBX. See Kit/ButterflyLicense.txt.
+https://opengameart.org/content/butterfly-animated
+
+Forest Bird Sounds and Camera • CC0
+https://opengameart.org/content/forest-bird-sounds
+https://opengameart.org/content/camera
+Stream Sounds by kurt • stream1.ogg and waterfall1.ogg, unmodified
+https://opengameart.org/content/stream-sounds
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+Stylized Skybox by NotJ0seph • MIT, see Sky/LICENSE. Daylight and sun adjustments.
+https://github.com/Josephy5/Stylized-Skybox
+Stylized Water URP by Chip Dorozhkin • MIT, see Shaders/LICENSE.txt.
+https://github.com/chipenstain/Stylized-Water-URP
+Brook.shader uses the Gerstner wave implementation and foam texture with a custom URP pass.
+Quaternius • Fern and foliage atlas, CC0, converted from GLB to FBX. https://poly.pizza/m/jqcanvH7D6
